@@ -6,8 +6,13 @@ import { componentTagger } from "lovable-tagger";
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
   server: {
-    host: "car-service-xdqj.onrender.com",
+    host: "::",
     port: 8080,
+  },
+   preview: {
+    allowedHosts: [
+      'car-service-xdqj.onrender.com'
+    ]
   },
   plugins: [
     react(),
